@@ -1,0 +1,12 @@
+{
+  "configurations_evaluated": 72,
+  "grid_complete_72": true,
+  "mean_RR_skill_vs_median_pct": 2.2966850847722653,
+  "RR_wins_vs_median": 63,
+  "RR_wins_vs_median_q_at_least_5": 63,
+  "HAC_p_below_0p05": 43,
+  "BH_p_below_0p05": 11,
+  "bootstrap_168_positive_lower_bound": 39,
+  "feature_ablations_executed": true,
+  "inference_note": "FDR is calculated across the complete 72-configuration TCI comparison family; configurations share overlapping market observations."
+}

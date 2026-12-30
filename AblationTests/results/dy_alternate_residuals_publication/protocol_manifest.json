@@ -1,0 +1,57 @@
+{
+  "experiment_name": "dy_alternate_residuals_publication",
+  "run_mode": "publication",
+  "data_path": "data/returns_hourly_core.npz",
+  "data_sha256": "596e6ebf0cab5acf792c34e6a6a48fc5d591f30088043371147da0cc20ec8236",
+  "T": 26303,
+  "N": 10,
+  "assets": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "BNBUSDT",
+    "SOLUSDT",
+    "XRPUSDT",
+    "ADAUSDT",
+    "DOGEUSDT",
+    "AVAXUSDT",
+    "LINKUSDT",
+    "LTCUSDT"
+  ],
+  "train_end": 18412,
+  "val_end": 22357,
+  "P_GRID": [
+    1,
+    2,
+    3
+  ],
+  "W_GRID": [
+    360,
+    720,
+    1080
+  ],
+  "Q_GRID": [
+    1,
+    5,
+    10,
+    22,
+    44,
+    72,
+    120,
+    168
+  ],
+  "GFEVD_H": 24,
+  "MODEL_L": 2,
+  "RAW_CONTEXT": 24,
+  "STRUCTURE_LAG": 24,
+  "LSTM_SEEDS": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "master_seed": 20260814,
+  "python": "3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0]",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "torch_device": "cpu"
+}

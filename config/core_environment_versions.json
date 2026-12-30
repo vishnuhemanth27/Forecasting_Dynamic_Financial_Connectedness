@@ -1,0 +1,11 @@
+{
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "torch": "2.8.0",
+  "device": "mps",
+  "scikit_learn": "1.6.1",
+  "scipy": "1.13.1",
+  "statsmodels": "0.14.6"
+}

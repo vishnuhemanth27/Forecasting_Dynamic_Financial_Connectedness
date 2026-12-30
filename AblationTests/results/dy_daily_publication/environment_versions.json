@@ -1,0 +1,11 @@
+{
+  "numpy": "2.4.6",
+  "pandas": "3.0.6",
+  "python": "3.11.16",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "torch": "2.6.0+cu124",
+  "device": "cuda",
+  "scikit_learn": "1.9.1",
+  "scipy": "1.17.1",
+  "statsmodels": "0.15.0"
+}

@@ -1,0 +1,16 @@
+Manuscript item,Path,Reading guidance
+"Main TCI MAE: persistence, SW0, ResidualRaw",results/forecasting/DY_submission_72_config_supplement.csv,72 configuration-level errors; use unweighted mean configuration percentage improvements
+Primary SW0-vs-persistence comparison,results/forecasting/DY_submission_72_config_supplement.csv,25.2% mean TCI MAE skill
+ResidualRaw-vs-SW0 and adjusted inference,results/forecasting/DY_submission_72_config_supplement.csv,3.92% mean TCI skill; 71 wins; 65 positive BH-adjusted significant
+Supplementary forecast comparisons,results/forecasting/core_core_model_results.csv,"Direct, return-first, ridge and structure-informed variants"
+Primary Dependence-aware comparison details,results/inference/core_dependence_aware_inference.csv,HAC and block bootstrap inference versus SW0
+Training-only static mean and median calibration,results/calibration/DY_constant_correction_full_72.csv,Full 72-configuration correction comparison
+ResidualRaw vs training-median statistical comparisons,results/inference/RR_vs_training_median_paired_inference.csv,"72 paired HAC tests, BH adjustment, block 72/168/336 intervals"
+"Aggregate diagonal, off-diagonal and intensity--allocation results",results/diagnostics/intensity_allocation_counterfactuals.csv,"72 x 4 panel; +2.59% diagonal, -0.40% off-diagonal, +0.51% intensity-only"
+Directional connectedness forecast accuracy,results/forecasting/DY_submission_72_config_supplement.csv,"TCI, FROM, TO and NET directional metrics"
+Feature-group analysis,results/diagnostics/feature_group_ablations_representative.csv,"18 rows at p=2, W=720 and q=10,22,72"
+Tail absolute-error diagnostics,results/diagnostics/tail_error_diagnostics.csv,90th percentile errors and ex-post SW0-hard observations
+Neural forecasting comparison,results/neural/tcn_matched_ridge_results.csv,"Matched TCN-ridge results, summary-only archived evidence"
+LSTM multi-seed summary,results/neural/lstm_multiseed_results.csv,Archived LSTM summaries; complete model archives not supplied
+Block-length and threshold robustness,results/neural/tcn_robustness_block_lengths.csv,Supplementary block-length robustness for neural comparisons
+Manuscript figures 1-5,figures_revised/,Redrawn from the archived results by scripts/regenerate_manuscript_figures.py

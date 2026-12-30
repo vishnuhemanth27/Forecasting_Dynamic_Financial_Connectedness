@@ -1,0 +1,4 @@
+model_or_benchmark,mean_TCI_skill_vs_SW0_pct,median_TCI_skill_vs_SW0_pct,wins_vs_SW0,RR_mean_improvement_vs_this_pct,RR_wins_vs_this
+Training-mean residual matrix correction,0.9582034888375266,0.9616290045747433,70,2.99036241985726,72.0
+Training-median scalar TCI correction,1.6485971559286559,1.886046692756721,61,2.296675287997491,63.0
+ResidualRaw,3.9174654797890156,4.130696819153975,71,,

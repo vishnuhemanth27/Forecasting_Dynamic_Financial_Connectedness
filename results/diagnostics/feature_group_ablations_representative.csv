@@ -1,0 +1,19 @@
+p,W,q,feature_group,n_features,alpha,validation_residual_matrix_mae,test_TCI_mae,test_TCI_skill_vs_SW0_pct,analysis_note
+2,720,10,Raw280,280,100000.0,0.000612111273051148,0.10896943795476688,4.791634574899694,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,10,RawLags240,240,100000.0,0.0006131189459197648,0.11063307524906536,3.338087686678215,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,10,RawPlusNetworkLevels,380,1000000.0,0.0006127248776380262,0.11163990511972038,2.4584040979088506,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,10,RawPlusNetworkDeltas,380,1000000.0,0.0006132255944398671,0.11165981447223647,2.4410089736858986,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,10,RawPlusNetworkAggregates,311,100000.0,0.0006124248681364302,0.10969236703213234,4.159999714097607,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,10,RawPlusAllNetwork,511,1000000.0,0.0006119416772481388,0.11153463994376892,2.5503759895385447,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,22,Raw280,280,100000.0,0.001109669666119506,0.19910253707614572,5.5470356049026055,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,22,RawLags240,240,10000.0,0.0011107812151999487,0.19833116972019527,5.912967322685114,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,22,RawPlusNetworkLevels,380,1000000.0,0.0011102019149754677,0.20536881946008037,2.5743515015702267,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,22,RawPlusNetworkDeltas,380,1000000.0,0.001112743647699495,0.20497540247011128,2.7609859939863868,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,22,RawPlusNetworkAggregates,311,100000.0,0.0011081793026962408,0.2021114012715856,4.119649761934285,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,22,RawPlusAllNetwork,511,1000000.0,0.001108522899350736,0.20514735739162773,2.6794116839948257,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,72,Raw280,280,100000.0,0.002763599562059107,0.5313850025877773,5.207968583976985,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,72,RawLags240,240,100000.0,0.0027646363827873986,0.5366273999478414,4.272794477010389,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,72,RawPlusNetworkLevels,380,1000000.0,0.002743917441443278,0.5501663653976474,1.8576227427526626,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,72,RawPlusNetworkDeltas,380,1000000.0,0.0027689286660786483,0.5462111432905649,2.5631818691978725,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,72,RawPlusNetworkAggregates,311,100000.0,0.0027304163194168244,0.5491150813120106,2.045157869991021,Exploratory post-hoc study; do not tune models using test outcomes
+2,720,72,RawPlusAllNetwork,511,1000000.0,0.0027375666712186014,0.5506688151282898,1.7679923797953356,Exploratory post-hoc study; do not tune models using test outcomes

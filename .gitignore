@@ -1,0 +1,4 @@
+# The return data are available on request, not in this repository (see README, Setup)
+*.npz
+# Python cache files (they contain local paths)
+__pycache__/
